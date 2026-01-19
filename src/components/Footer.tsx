@@ -13,7 +13,7 @@ const Footer = () => {
                 <span className="text-primary-foreground font-bold text-xl">D</span>
               </div>
               <span className="text-xl font-bold">
-                DCode <span className="text-primary">Studio</span>
+                D-Code <span className="text-primary">Studio</span>
               </span>
             </div>
             <p className="text-background/70 text-sm leading-relaxed">
@@ -99,11 +99,11 @@ const Footer = () => {
               </li>
               <li>
                 <a
-                  href="mailto:info@dcodestudio.com"
+                  href="mailto:info@d-codestudio.com"
                   className="flex items-center gap-3 text-background/70 hover:text-primary text-sm transition-colors duration-300 group"
                 >
                   <Mail className="w-5 h-5 text-primary shrink-0 transition-transform duration-300 group-hover:scale-110" />
-                  info@dcodestudio.com
+                  info@d-codestudio.com
                 </a>
               </li>
             </ul>
@@ -113,7 +113,7 @@ const Footer = () => {
         <div className="border-t border-background/10 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-background/60 text-sm">
-              © {new Date().getFullYear()} DCode Studio. All rights reserved.
+              © {new Date().getFullYear()} D-Code Studio. All rights reserved.
             </p>
             <div className="flex gap-6">
               <Link to="#" className="text-background/60 hover:text-primary text-sm transition-colors duration-300">
