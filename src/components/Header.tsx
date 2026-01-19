@@ -27,7 +27,7 @@ const Header = () => {
               <span className="text-primary-foreground font-bold text-xl">D</span>
             </div>
             <span className="text-xl font-bold text-foreground">
-              DCode <span className="text-primary">Studio</span>
+              D-Code <span className="text-primary">Studio</span>
             </span>
           </Link>
 
